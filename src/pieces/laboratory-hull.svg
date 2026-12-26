@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="laboratory-hull-face" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset=".62" stop-color="#E5EAF0"/>
+      <stop offset="1" stop-color="#ADB9C6"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M919 347L923 343Q927 339 927 334V312Q927 286 953 286H975" stroke="#17263A" stroke-width="24"/>
+    <path d="M919 347L923 343Q927 339 927 334V312Q927 286 953 286H975" stroke="#ADB9C6" stroke-width="19"/>
+    <path d="M929 331V311Q929 290 952 289H973" stroke="#F9FCFF" stroke-width="3"/>
+    <path d="M932 318H920M938 293L946 303M959 275V297" stroke="#69778B" stroke-width="2"/>
+  </g>
+  <path d="M987 216H1209L1228 238V330L1210 352H986L968 332V239Z" fill="#17263A"/>
+  <g stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+    <path d="M988 218H1208L1226 239V329L1209 350H987L970 331V240Z" fill="url(#laboratory-hull-face)"/>
+    <path d="M970 331H1226L1209 350H987Z" fill="#69778B"/>
+    <path d="M970 240H1226L1208 218H988Z" fill="#E5EAF0"/>
+    <path d="M1074 218H1194V225H1074Z" fill="#69778B"/>
+    <path d="M1087 249H1179L1193 263V315L1179 329H1087L1073 315V263Z" fill="#69778B"/>
+    <path d="M1089 255H1177L1187 265V310L1181 316H1085L1079 310V265Z" fill="#17263A"/>
+    <path d="M1085 316H1181L1178 323H1088Z" fill="#ADB9C6"/>
+    <path d="M1023 345H1053V352H1023ZM1169 345H1199V352H1169Z" fill="#ADB9C6"/>
+    <path d="M1216 225H1227V235H1216Z M1216 335H1227V345H1216Z" fill="#FFC84A"/>
+    <path d="M980 271H989V302H980Z" fill="#FFC84A"/>
+    <path d="M997 254H1059V299H997Z" fill="#69778B"/>
+    <path d="M1009 260V293M1019 260V293M1029 260V293M1039 260V293M1049 260V293" fill="none" stroke="#E5EAF0" stroke-width="3"/>
+    <path d="M997 312H1058V325H997Z" fill="#ADB9C6"/>
+    <path d="M1002 315H1011V322H1002Z M1017 315H1026V322H1017Z M1032 315H1041V322H1032Z" fill="#FFC84A" stroke-width="1.25"/>
+    <path d="M1202 251H1216V272H1202Z M1202 297H1216V320H1202Z" fill="#ADB9C6" stroke-width="1.25"/>
+  </g>
+  <path d="M990 244H1054M1090 319H1176M1090 337H1155" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+</svg>
