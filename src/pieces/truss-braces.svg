@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M184 409L235 455L286 409L352 455L419 409L489 455L557 409L622 455 M221 409V455M419 409V455M589 409V455" stroke="#17263A" stroke-width="6"/>
+      <path d="M184 409L235 455L286 409L352 455L419 409L489 455L557 409L622 455 M221 409V455M419 409V455M589 409V455" stroke="#ADB9C6" stroke-width="3.5"/>
+      <path d="M194 418L218 440M296 416L330 440M428 415L470 442M568 416L597 437" stroke="#E5EAF0" stroke-width="1.25"/>
+    </g>
+    <g transform="translate(1600 0) scale(-1 1)">
+      <path d="M184 409L235 455L286 409L352 455L419 409L489 455L557 409L622 455 M221 409V455M419 409V455M589 409V455" stroke="#17263A" stroke-width="6"/>
+      <path d="M184 409L235 455L286 409L352 455L419 409L489 455L557 409L622 455 M221 409V455M419 409V455M589 409V455" stroke="#ADB9C6" stroke-width="3.5"/>
+      <path d="M194 418L218 440M296 416L330 440M428 415L470 442M568 416L597 437" stroke="#E5EAF0" stroke-width="1.25"/>
+    </g>
+  </g>
+</svg>

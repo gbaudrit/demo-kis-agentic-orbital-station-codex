@@ -1,0 +1,38 @@
+name: Station checks
+
+on:
+  pull_request:
+  push:
+    branches: [main, integration/orbital-station]
+  workflow_dispatch:
+    inputs:
+      require_complete:
+        description: Require every SVG in the manifest
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      STATION_REQUIRE_COMPLETE: ${{ ((github.event_name == 'pull_request' && github.base_ref == 'main' && github.head_ref == 'integration/orbital-station') || (github.event_name == 'workflow_dispatch' && inputs.require_complete)) && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: station-browser-report
+          path: test-results/
+          if-no-files-found: ignore

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Docking transition collars</title>
+  <desc>Two keyed metal and gold coupling rings secure the glazed transfer chamber between the hub and shuttle.</desc>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <!-- The hub sleeve reaches y=571. This tongue starts at y=565. -->
+    <path d="M786 565H814V575H786Z" fill="#ADB9C6" stroke-width="2"/>
+    <path d="M789 566V573 M800 566V574 M811 566V573" stroke="#69778B" stroke-width="1.25"/>
+    <!-- Upper chamber bed spans x=776 through x=824 and seats at y=587. -->
+    <path d="M780 573H820L827 578V584L824 587H776L773 584V578Z" fill="#ADB9C6" stroke-width="2.5"/>
+    <path d="M776 577Q800 573 824 577L828 581V585Q800 581 772 585V581Z" fill="#FFC84A" stroke-width="2"/>
+    <path d="M778 580Q800 576 822 580" fill="none" stroke="#FFF1C8" stroke-width="1.25"/>
+    <path d="M778 585Q800 582 822 585" fill="none" stroke="#69778B" stroke-width="1.25"/>
+    <g fill="#F9FCFF" stroke-width="1">
+      <circle cx="781" cy="581" r="1.25"/>
+      <circle cx="819" cy="581" r="1.25"/>
+    </g>
+    <!-- Lower chamber bed spans x=776 through x=824 and seats at y=679. -->
+    <path d="M776 679H824L827 683V691L823 694H777L773 691V683Z" fill="#ADB9C6" stroke-width="2.5"/>
+    <path d="M780 681V690 M789 680V688 M811 680V688 M820 681V690" stroke="#69778B" stroke-width="1.25"/>
+    <path d="M774 691L780 688H820L826 691V698L821 701H779L774 698Z" fill="#FFC84A" stroke-width="2.5"/>
+    <path d="M779 694H821" fill="none" stroke="#FFF1C8" stroke-width="1.25"/>
+    <path d="M782 700H818V704H782Z" fill="#69778B" stroke-width="2"/>
+    <g fill="#F9FCFF" stroke-width="1">
+      <circle cx="783" cy="696" r="1.35"/>
+      <circle cx="792" cy="696" r="1.35"/>
+      <circle cx="808" cy="696" r="1.35"/>
+      <circle cx="817" cy="696" r="1.35"/>
+    </g>
+  </g>
+</svg>

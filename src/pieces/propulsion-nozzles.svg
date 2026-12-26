@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Pair of primary propulsion nozzles</title>
+  <defs>
+    <linearGradient id="propulsion-nozzles-metal" x2="0" y2="1">
+      <stop stop-color="#E5EAF0"/><stop offset=".22" stop-color="#ADB9C6"/>
+      <stop offset=".62" stop-color="#69778B"/><stop offset="1" stop-color="#3C4B5D"/>
+    </linearGradient>
+    <linearGradient id="propulsion-nozzles-mouth" x2="1" y2="0">
+      <stop stop-color="#17263A"/><stop offset="1" stop-color="#07122D"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M1229 597H1241L1252 600V612L1241 615H1229Z" fill="#ADB9C6" stroke-width="2"/>
+    <path d="M1234 596H1241V616H1234Z" fill="#FFC84A" stroke-width="1.5"/>
+    <path d="M1248 599Q1276 597 1299 587Q1306 588 1306 606Q1306 624 1299 625Q1276 615 1248 613Z" fill="url(#propulsion-nozzles-metal)" stroke-width="2"/>
+    <path d="M1250 603Q1273 600 1296 591M1252 611Q1278 612 1298 621" fill="none" stroke="#E5EAF0" stroke-opacity=".75" stroke-width="1.2"/>
+    <path d="M1262 598Q1259 606 1262 614M1277 594Q1274 606 1277 618" fill="none" stroke-width="1.45"/>
+    <ellipse cx="1300.5" cy="606" rx="5.5" ry="18.2" fill="url(#propulsion-nozzles-mouth)" stroke-width="1.5"/>
+    <path d="M1300 590Q1303 600 1302 606" fill="none" stroke="#FFC84A" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M1229 652H1241L1252 655V667L1241 670H1229Z" fill="#ADB9C6" stroke-width="2"/>
+    <path d="M1234 651H1241V671H1234Z" fill="#FFC84A" stroke-width="1.5"/>
+    <path d="M1248 654Q1276 652 1299 642Q1306 643 1306 661Q1306 679 1299 680Q1276 670 1248 668Z" fill="url(#propulsion-nozzles-metal)" stroke-width="2"/>
+    <path d="M1250 658Q1273 655 1296 646M1252 666Q1278 667 1298 676" fill="none" stroke="#E5EAF0" stroke-opacity=".75" stroke-width="1.2"/>
+    <path d="M1262 653Q1259 661 1262 669M1277 649Q1274 661 1277 673" fill="none" stroke-width="1.45"/>
+    <ellipse cx="1300.5" cy="661" rx="5.5" ry="18.2" fill="url(#propulsion-nozzles-mouth)" stroke-width="1.5"/>
+    <path d="M1300 645Q1303 655 1302 661" fill="none" stroke="#FFC84A" stroke-width="1.05" stroke-linecap="round"/>
+  </g>
+</svg>

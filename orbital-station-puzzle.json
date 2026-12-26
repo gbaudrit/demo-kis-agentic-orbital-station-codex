@@ -1,0 +1,273 @@
+{
+  "name": "Orbital Research Station",
+  "viewBox": "0 0 1600 900",
+  "integrationRef": "refs/heads/integration/orbital-station",
+  "pieces": [
+    {
+      "id": "truss-braces",
+      "name": "Truss diagonal braces",
+      "branch": "task/truss-braces",
+      "path": "src/pieces/truss-braces.svg",
+      "layer": 10
+    },
+    {
+      "id": "shuttle-wings",
+      "name": "Swept shuttle wings",
+      "branch": "task/shuttle-wings",
+      "path": "src/pieces/shuttle-wings.svg",
+      "layer": 20
+    },
+    {
+      "id": "propulsion-thrusters",
+      "name": "Auxiliary propulsion pods",
+      "branch": "task/propulsion-thrusters",
+      "path": "src/pieces/propulsion-thrusters.svg",
+      "layer": 30
+    },
+    {
+      "id": "communication-antennas",
+      "name": "Secondary communication antennas",
+      "branch": "task/communication-antennas",
+      "path": "src/pieces/communication-antennas.svg",
+      "layer": 40
+    },
+    {
+      "id": "solar-masts",
+      "name": "Solar support masts",
+      "branch": "task/solar-masts",
+      "path": "src/pieces/solar-masts.svg",
+      "layer": 50
+    },
+    {
+      "id": "truss-rails",
+      "name": "Main truss rails",
+      "branch": "task/truss-rails",
+      "path": "src/pieces/truss-rails.svg",
+      "layer": 60
+    },
+    {
+      "id": "truss-mounts",
+      "name": "Overhead module stanchions",
+      "branch": "task/truss-mounts",
+      "path": "src/pieces/truss-mounts.svg",
+      "layer": 70
+    },
+    {
+      "id": "propulsion-chassis",
+      "name": "Propulsion service chassis",
+      "branch": "task/propulsion-chassis",
+      "path": "src/pieces/propulsion-chassis.svg",
+      "layer": 80
+    },
+    {
+      "id": "habitat-hull",
+      "name": "Pressurized habitat hull",
+      "branch": "task/habitat-hull",
+      "path": "src/pieces/habitat-hull.svg",
+      "layer": 90
+    },
+    {
+      "id": "laboratory-hull",
+      "name": "Science laboratory hull",
+      "branch": "task/laboratory-hull",
+      "path": "src/pieces/laboratory-hull.svg",
+      "layer": 100
+    },
+    {
+      "id": "communication-mast",
+      "name": "Communications mast",
+      "branch": "task/communication-mast",
+      "path": "src/pieces/communication-mast.svg",
+      "layer": 110
+    },
+    {
+      "id": "communication-dish",
+      "name": "Main parabolic dish",
+      "branch": "task/communication-dish",
+      "path": "src/pieces/communication-dish.svg",
+      "layer": 120
+    },
+    {
+      "id": "docking-tunnel",
+      "name": "Glazed transfer tunnel",
+      "branch": "task/docking-tunnel",
+      "path": "src/pieces/docking-tunnel.svg",
+      "layer": 130
+    },
+    {
+      "id": "shuttle-fuselage",
+      "name": "Shuttle fuselage",
+      "branch": "task/shuttle-fuselage",
+      "path": "src/pieces/shuttle-fuselage.svg",
+      "layer": 140
+    },
+    {
+      "id": "hub-hull",
+      "name": "Octagonal command hull",
+      "branch": "task/hub-hull",
+      "path": "src/pieces/hub-hull.svg",
+      "layer": 150
+    },
+    {
+      "id": "truss-joints",
+      "name": "Truss couplers and joints",
+      "branch": "task/truss-joints",
+      "path": "src/pieces/truss-joints.svg",
+      "layer": 160
+    },
+    {
+      "id": "hub-connectors",
+      "name": "Command connection sockets",
+      "branch": "task/hub-connectors",
+      "path": "src/pieces/hub-connectors.svg",
+      "layer": 170
+    },
+    {
+      "id": "solar-frames",
+      "name": "Golden solar panel frames",
+      "branch": "task/solar-frames",
+      "path": "src/pieces/solar-frames.svg",
+      "layer": 180
+    },
+    {
+      "id": "solar-cells",
+      "name": "Photovoltaic cell grids",
+      "branch": "task/solar-cells",
+      "path": "src/pieces/solar-cells.svg",
+      "layer": 190
+    },
+    {
+      "id": "solar-joints",
+      "name": "Solar articulation assemblies",
+      "branch": "task/solar-joints",
+      "path": "src/pieces/solar-joints.svg",
+      "layer": 200
+    },
+    {
+      "id": "habitat-portholes",
+      "name": "Habitat portholes",
+      "branch": "task/habitat-portholes",
+      "path": "src/pieces/habitat-portholes.svg",
+      "layer": 210
+    },
+    {
+      "id": "habitat-hatch",
+      "name": "Habitat personnel hatch",
+      "branch": "task/habitat-hatch",
+      "path": "src/pieces/habitat-hatch.svg",
+      "layer": 220
+    },
+    {
+      "id": "habitat-equipment",
+      "name": "Habitat external equipment",
+      "branch": "task/habitat-equipment",
+      "path": "src/pieces/habitat-equipment.svg",
+      "layer": 230
+    },
+    {
+      "id": "laboratory-glazing",
+      "name": "Laboratory observatory glazing",
+      "branch": "task/laboratory-glazing",
+      "path": "src/pieces/laboratory-glazing.svg",
+      "layer": 240
+    },
+    {
+      "id": "laboratory-instruments",
+      "name": "Visible laboratory instruments",
+      "branch": "task/laboratory-instruments",
+      "path": "src/pieces/laboratory-instruments.svg",
+      "layer": 250
+    },
+    {
+      "id": "laboratory-radiator",
+      "name": "Laboratory radiator bank",
+      "branch": "task/laboratory-radiator",
+      "path": "src/pieces/laboratory-radiator.svg",
+      "layer": 260
+    },
+    {
+      "id": "hub-glazing",
+      "name": "Command observation glazing",
+      "branch": "task/hub-glazing",
+      "path": "src/pieces/hub-glazing.svg",
+      "layer": 270
+    },
+    {
+      "id": "hub-details",
+      "name": "Command access panels",
+      "branch": "task/hub-details",
+      "path": "src/pieces/hub-details.svg",
+      "layer": 280
+    },
+    {
+      "id": "docking-mechanism",
+      "name": "Tunnel docking mechanism",
+      "branch": "task/docking-mechanism",
+      "path": "src/pieces/docking-mechanism.svg",
+      "layer": 290
+    },
+    {
+      "id": "docking-collars",
+      "name": "Docking coupling collars",
+      "branch": "task/docking-collars",
+      "path": "src/pieces/docking-collars.svg",
+      "layer": 300
+    },
+    {
+      "id": "shuttle-cockpit",
+      "name": "Shuttle cockpit glazing",
+      "branch": "task/shuttle-cockpit",
+      "path": "src/pieces/shuttle-cockpit.svg",
+      "layer": 310
+    },
+    {
+      "id": "shuttle-engines",
+      "name": "Twin shuttle engines",
+      "branch": "task/shuttle-engines",
+      "path": "src/pieces/shuttle-engines.svg",
+      "layer": 320
+    },
+    {
+      "id": "propulsion-tanks",
+      "name": "Paired propulsion tanks",
+      "branch": "task/propulsion-tanks",
+      "path": "src/pieces/propulsion-tanks.svg",
+      "layer": 330
+    },
+    {
+      "id": "propulsion-nozzles",
+      "name": "Propulsion main nozzles",
+      "branch": "task/propulsion-nozzles",
+      "path": "src/pieces/propulsion-nozzles.svg",
+      "layer": 340
+    },
+    {
+      "id": "utility-power",
+      "name": "Station power conduits",
+      "branch": "task/utility-power",
+      "path": "src/pieces/utility-power.svg",
+      "layer": 350
+    },
+    {
+      "id": "utility-data",
+      "name": "Station data conduits",
+      "branch": "task/utility-data",
+      "path": "src/pieces/utility-data.svg",
+      "layer": 360
+    },
+    {
+      "id": "utility-mounts",
+      "name": "Conduit mounts and crossings",
+      "branch": "task/utility-mounts",
+      "path": "src/pieces/utility-mounts.svg",
+      "layer": 370
+    },
+    {
+      "id": "utility-connectors",
+      "name": "Utility connector endpoints",
+      "branch": "task/utility-connectors",
+      "path": "src/pieces/utility-connectors.svg",
+      "layer": 380
+    }
+  ]
+}

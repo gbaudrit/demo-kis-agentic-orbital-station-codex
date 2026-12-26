@@ -17,10 +17,10 @@ The environment exposes native sub-agent delegation. A detached trial worktree w
 
 - Issues are enabled. The repository API returned seven enabled native types (Epic, Feature, Stage, Task Group, Task, Review Task and Bug) and the native planning statuses (Draft, Backlog, Todo, In progress, In review, Done, Not planned and Duplicate).
 - All 23 Review Task labels were previewed, synchronized and read back with their manifest colors and descriptions. The Windows Python launcher was unavailable, so the preview and the same GitHub CLI upserts were run in PowerShell against the explicit execution repository.
-- `main` is protected by a pull request ruleset. Verify form availability after the setup PR reaches `main`, before creating delivery issues.
-- Verify native parent and blocking relationships in both directions on actual, authorized delivery issues. No disposable issues were created.
+- `main` is protected by a pull request ruleset. Setup [PR #1](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/pull/1) merged with maintainer approval. The repository API returned all 30 form definitions and the chooser configuration from `main` before delivery issue creation. The signed-in web chooser was unavailable for a separate visual check.
+- The [issue index](docs/issues.md) records the hierarchy, direct dependencies and standalone coverage relationship checked in GitHub on the actual delivery issues.
 - Private vulnerability reporting was disabled at inspection. The acting GitHub account has write access without administrative rights. The maintainer can enable the feature or agree a private reporting channel under the [security policy](SECURITY.md).
 
 ## Live Viewer compatibility
 
-The local Live Viewer checkout at `b2d9106` accepts at most 24 pieces in a manifest. The orbital challenge requires an inventory at the granularity of its actual visual Tasks and expects about 38 implementation Tasks. If the agreed inventory exceeds 24 pieces, a compatible Viewer revision is needed for full progressive observation. The Viewer is maintained separately from this repository.
+The [versioned manifest](orbital-station-puzzle.json) defines 38 unitary SVG contributions. The local Live Viewer at `b2d9106` rejected that actual file because its parser accepts at most 24 pieces. The maintainer requested a capacity change from the Viewer owner. An isolated build of the updated local server source accepted the complete manifest, discovered the execution checkout and returned 38 live entries and 38 integrated entries in its initial event snapshot. The snapshot identified the real integration commit and accurately reported the absent worktrees and files. Use the compatible Viewer build for execution.
