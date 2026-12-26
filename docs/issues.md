@@ -27,48 +27,48 @@ Each security and UX Stage is blocked by the implementation Stage in the same ro
 
 ## Visual Task handoffs
 
-Relative paths, layers, exclusive write ownership and geometric readiness are defined in the [geometry contract](geometry.md) and [manifest](../orbital-station-puzzle.json). An em dash in the prerequisite column indicates that the approved geometry supplies the interface.
+The [assembly sequence](assembly-sequence.md) sets the dispatch order and identifies a physical attachment for each new piece. Relative paths, layers and exclusive write ownership are defined in the [geometry contract](geometry.md) and [manifest](../orbital-station-puzzle.json). An em dash in the prerequisite column indicates that the approved geometry supplies the interface.
 
 | Feature | Visual Task | Local branch | Direct prerequisites |
 | --- | --- | --- | --- |
 | Command hub | [Build the octagonal command hull](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/12) | `task/hub-hull` | — |
 | Command hub | [Fit the command observation glazing](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/13) | `task/hub-glazing` | [#12](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/12) |
-| Command hub | [Build the command connection sockets](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) | `task/hub-connectors` | — |
+| Command hub | [Build the command connection sockets](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) | `task/hub-connectors` | [#12](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/12) |
 | Command hub | [Add the command access panels](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/15) | `task/hub-details` | [#12](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/12) |
-| Structural truss | [Build the twin main truss rails](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/23) | `task/truss-rails` | — |
+| Structural truss | [Build the twin main truss rails](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/23) | `task/truss-rails` | [#25](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/25) |
 | Structural truss | [Fit the truss diagonal braces](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/24) | `task/truss-braces` | [#23](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/23) |
 | Structural truss | [Fit the truss couplers and joints](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/25) | `task/truss-joints` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
-| Structural truss | [Build the overhead module stanchions](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/26) | `task/truss-mounts` | — |
-| Solar arrays | [Build the solar support masts](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/34) | `task/solar-masts` | — |
-| Solar arrays | [Build the golden solar panel frames](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/35) | `task/solar-frames` | — |
+| Structural truss | [Build the overhead module stanchions](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/26) | `task/truss-mounts` | [#23](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/23) |
+| Solar arrays | [Build the solar support masts](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/34) | `task/solar-masts` | [#37](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/37) |
+| Solar arrays | [Build the golden solar panel frames](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/35) | `task/solar-frames` | [#37](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/37) |
 | Solar arrays | [Fit the photovoltaic cell grids](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/36) | `task/solar-cells` | [#35](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/35) |
-| Solar arrays | [Fit the solar articulation assemblies](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/37) | `task/solar-joints` | [#25](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/25), [#35](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/35), [#34](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/34) |
-| Habitat module | [Build the pressurized habitat hull](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) | `task/habitat-hull` | — |
-| Habitat module | [Build the habitat porthole row](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/46) | `task/habitat-portholes` | — |
+| Solar arrays | [Fit the solar articulation assemblies](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/37) | `task/solar-joints` | [#25](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/25) |
+| Habitat module | [Build the pressurized habitat hull](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) | `task/habitat-hull` | [#26](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/26) |
+| Habitat module | [Build the habitat porthole row](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/46) | `task/habitat-portholes` | [#45](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) |
 | Habitat module | [Fit the habitat personnel hatch](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/47) | `task/habitat-hatch` | [#45](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) |
 | Habitat module | [Fit the habitat external equipment](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/48) | `task/habitat-equipment` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14), [#45](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) |
 | Science laboratory | [Build the science laboratory hull](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/56) | `task/laboratory-hull` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
 | Science laboratory | [Fit the laboratory observatory glazing](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/57) | `task/laboratory-glazing` | [#56](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/56) |
-| Science laboratory | [Add the visible laboratory instruments](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/58) | `task/laboratory-instruments` | [#57](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/57) |
-| Science laboratory | [Build the laboratory radiator bank](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/59) | `task/laboratory-radiator` | — |
-| Communication system | [Build the communications mast](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/67) | `task/communication-mast` | — |
-| Communication system | [Build the main parabolic dish](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/68) | `task/communication-dish` | — |
+| Science laboratory | [Add the visible laboratory instruments](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/58) | `task/laboratory-instruments` | [#56](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/56), [#57](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/57) |
+| Science laboratory | [Build the laboratory radiator bank](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/59) | `task/laboratory-radiator` | [#56](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/56) |
+| Communication system | [Build the communications mast](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/67) | `task/communication-mast` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
+| Communication system | [Build the main parabolic dish](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/68) | `task/communication-dish` | [#67](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/67) |
 | Communication system | [Fit the secondary antennas](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/69) | `task/communication-antennas` | [#67](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/67) |
-| Docking system | [Build the glazed transfer tunnel](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/77) | `task/docking-tunnel` | — |
-| Docking system | [Fit the docking coupling collars](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/78) | `task/docking-collars` | [#77](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/77), [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
+| Docking system | [Build the glazed transfer tunnel](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/77) | `task/docking-tunnel` | [#78](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/78) |
+| Docking system | [Fit the docking coupling collars](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/78) | `task/docking-collars` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
 | Docking system | [Fit the tunnel docking mechanism](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/79) | `task/docking-mechanism` | [#77](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/77) |
-| Space shuttle | [Build the shuttle fuselage](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/87) | `task/shuttle-fuselage` | — |
+| Space shuttle | [Build the shuttle fuselage](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/87) | `task/shuttle-fuselage` | [#78](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/78) |
 | Space shuttle | [Fit the shuttle cockpit glazing](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/88) | `task/shuttle-cockpit` | [#87](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/87) |
-| Space shuttle | [Build the swept shuttle wings](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/89) | `task/shuttle-wings` | — |
-| Space shuttle | [Build the twin shuttle engines](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/90) | `task/shuttle-engines` | — |
+| Space shuttle | [Build the swept shuttle wings](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/89) | `task/shuttle-wings` | [#87](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/87) |
+| Space shuttle | [Build the twin shuttle engines](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/90) | `task/shuttle-engines` | [#87](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/87) |
 | Propulsion module | [Build the propulsion service chassis](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/98) | `task/propulsion-chassis` | [#14](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/14) |
 | Propulsion module | [Fit the paired propulsion tanks](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/99) | `task/propulsion-tanks` | [#98](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/98) |
-| Propulsion module | [Build the propulsion main nozzles](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/100) | `task/propulsion-nozzles` | — |
-| Propulsion module | [Build the auxiliary propulsion pods](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/101) | `task/propulsion-thrusters` | — |
-| Utility network | [Route the station power conduits](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109) | `task/utility-power` | — |
-| Utility network | [Route the station data conduits](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110) | `task/utility-data` | — |
-| Utility network | [Fit the utility connector endpoints](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/111) | `task/utility-connectors` | [#110](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110), [#109](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109) |
-| Utility network | [Fit the conduit mounts and crossings](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/112) | `task/utility-mounts` | [#110](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110), [#109](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109) |
+| Propulsion module | [Build the propulsion main nozzles](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/100) | `task/propulsion-nozzles` | [#98](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/98) |
+| Propulsion module | [Build the auxiliary propulsion pods](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/101) | `task/propulsion-thrusters` | [#98](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/98) |
+| Utility network | [Route the station power conduits](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109) | `task/utility-power` | [#45](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) |
+| Utility network | [Route the station data conduits](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110) | `task/utility-data` | [#45](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/45) |
+| Utility network | [Fit the utility connector endpoints](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/111) | `task/utility-connectors` | [#109](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109), [#110](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110) |
+| Utility network | [Fit the conduit mounts and crossings](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/112) | `task/utility-mounts` | [#109](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/109), [#110](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/110) |
 
 ### Cross-Feature geometry prerequisites
 
@@ -76,12 +76,17 @@ Arrows point from the producing Task to the Task that needs its actual geometry.
 
 ```mermaid
 flowchart LR
-  issue14["#14 Command connection sockets"] --> issue25["#25 Truss couplers and joints"]
-  issue25["#25 Truss couplers and joints"] --> issue37["#37 Solar articulation assemblies"]
-  issue14["#14 Command connection sockets"] --> issue48["#48 Habitat external equipment"]
-  issue14["#14 Command connection sockets"] --> issue56["#56 Science laboratory hull"]
-  issue14["#14 Command connection sockets"] --> issue78["#78 Docking coupling collars"]
-  issue14["#14 Command connection sockets"] --> issue98["#98 Propulsion service chassis"]
+  issue14["#14 hub-connectors"] --> issue25["#25 truss-joints"]
+  issue26["#26 truss-mounts"] --> issue45["#45 habitat-hull"]
+  issue14["#14 hub-connectors"] --> issue48["#48 habitat-equipment"]
+  issue14["#14 hub-connectors"] --> issue56["#56 laboratory-hull"]
+  issue14["#14 hub-connectors"] --> issue67["#67 communication-mast"]
+  issue14["#14 hub-connectors"] --> issue78["#78 docking-collars"]
+  issue78["#78 docking-collars"] --> issue87["#87 shuttle-fuselage"]
+  issue14["#14 hub-connectors"] --> issue98["#98 propulsion-chassis"]
+  issue25["#25 truss-joints"] --> issue37["#37 solar-joints"]
+  issue45["#45 habitat-hull"] --> issue109["#109 utility-power"]
+  issue45["#45 habitat-hull"] --> issue110["#110 utility-data"]
 ```
 
 ## Transverse implementation and validation
@@ -92,4 +97,4 @@ flowchart LR
 | [Add station contract, browser smoke and CI checks](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/8) | [#7](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/7) |
 | [Prepare consolidated station candidate](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/9) | [#107](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/107), [#96](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/96), [#85](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/85), [#75](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/75), [#65](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/65), [#54](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/54), [#43](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/43), [#32](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/32), [#21](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/21), [#10](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/10), [#8](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/8) |
 
-The verified graph contains 119 issues, 117 native parent links and 121 native blocking links. The standalone UX coverage Feature is linked to the Epic through the nonblocking native relationship.
+The verified graph contains 119 issues, 117 native parent links and 137 native blocking links. The standalone UX coverage Feature is linked to the Epic through the nonblocking native relationship.

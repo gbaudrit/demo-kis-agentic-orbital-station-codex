@@ -46,13 +46,13 @@ A datum is a shared drawing coordinate in the main view. The piece at the front 
 | Interface | Datum and allowed overlap | Geometry handoff and trim owner |
 | --- | --- | --- |
 | Hub to truss | (660,432), (940,432). Overlap at the horizontal port centerline only. | `hub-connectors` publishes the shoulder sections. `truss-joints` fits to them; the command socket trim remains in front. |
-| Truss to solar banks | (156,432), (1444,432). Telescope the outer rail fittings into the array housings. | `truss-joints` publishes both outer faces; `solar-joints` owns the front couplings and also mates with mast lands and frame ears. |
+| Truss to solar banks | (156,432), (1444,432). Telescope the outer rail fittings into the array housings. | `truss-joints` publishes both outer faces. `solar-joints` owns the front couplings and publishes the lands and pivot profiles used by the mast housings and frame ears. |
 | Truss to overhead modules | Habitat x=358/533 from y=402 to y=350. Laboratory x=1038/1184 from y=402 to y=352. | `truss-mounts` owns risers and caps. Each hull owns the sole above the cap. The fixed horizontal rail seat and sole datums establish this join. |
 | Habitat to hub | (624,286) to (684,350). Short curved transfer elbow with a sleeve overlapping the hub mate. | `habitat-equipment` fits the cabin end and finished command elbow socket. `hub-connectors` owns the foreground socket. |
 | Laboratory to hub | (968,286) to (916,350). Mirror the short crew link in orientation while matching the narrower lab body. | `laboratory-hull` fits the finished command elbow socket. `hub-connectors` owns the foreground socket. |
 | Lab to radiator | (1228,230) and (1228,340), with exchange lines feeding the right-side radiator. | `laboratory-hull` owns the port seats and `laboratory-radiator` the local leads and outside seals. Both use the fixed seat coordinates. |
 | Hub to communications mast | (800,288), with dish heel at (800,108). | `communication-mast` owns the tower and lower flange. `hub-connectors` owns the hub trim. Dish and mast share the fixed heel. Secondary arms fit the mast’s published bracket angles. |
-| Hub to dock to shuttle | (800,560) and (800,704). Mate around the x=800 axis with underlapping tunnel and nose. | `docking-collars` fits the completed command socket and tunnel caps. `shuttle-fuselage` connects to the fixed lower collar window and upper nose seam. |
+| Hub to dock to shuttle | (800,560) and (800,704). Mate around the x=800 axis with underlapping tunnel and nose. | `docking-collars` fits the completed command socket and publishes both tunnel seats. The tunnel fits those seats. `shuttle-fuselage` connects to the fixed lower collar window and upper nose seam. |
 | Hub to service propulsion | (902,512) near the lower-right hub bevel; transition to the service chassis near (950,622). | `hub-connectors` publishes the service socket. `propulsion-chassis` fits the elbow from the socket to the chassis body; own its front end trim. |
 | Propulsion chassis to nozzles | (1234,606), (1234,661) for main bells; (1208,559) and (1208,709) for pod support feet. | The chassis owns fixed mounting lands and nozzles/thrusters own the mating ring or support arm. Tanks fit rack seats published by `propulsion-chassis`. |
 | Utility terminations | Array takeoffs (156,456) and (1444,456). At the hub use (676,474)/(924,474) for power and (681,488)/(919,488) for data. Habitat (449,350)/(465,350); laboratory (1136,352)/(1152,352); service (1070,568)/(1082,568), power/data respectively. | Route owners publish widths, bends and final approach tangents. `utility-connectors` owns the boots and endpoint trim, `utility-mounts` owns clips and local overpasses. Use adjacent paired seats where both networks terminate at a module. |
@@ -92,7 +92,7 @@ Eight visible deep-blue grid panels with golden borders surround two masts at x=
 | `solar-masts` | Paired segmented vertical mast members with central support housings. Locate the axes at x=128 and x=1472 over y=96–758. Leave the eight panel bays clear and publish the final housing plus attachment-land outlines. | 50 | Published geometry |
 | `solar-frames` | Eight framed panel apertures and short mechanical ears for the paired array banks. Fit each aperture in the published solar bays, mirror the bank geometry about x=800 and publish each aperture inset and hinge-ear profile. | 180 | Published geometry |
 | `solar-cells` | Eight coherent, fine-lined deep-blue photovoltaic surfaces. Fill each actual frame aperture with a consistent grid clipped within its finished rim. Preserve the central gap, gold edges and the separation between panels. | 190 | `solar-frames` |
-| `solar-joints` | Mast articulation hinges, arms and the two array-to-truss mating collars. Fit the actual mast lands, frame ears and truss shoulders at the declared datums. Keep panel interiors clear and mount collars centered on y=432. | 200 | `solar-masts`, `solar-frames`, `truss-joints` |
+| `solar-joints` | Mast articulation hinges, arms and the two array-to-truss mating collars. Fit the actual truss shoulders and publish the mast lands and frame-ear interfaces at the declared datums. Keep panel interiors clear and mount collars centered on y=432. | 200 | `truss-joints` |
 
 ### Habitat module
 
@@ -113,7 +113,7 @@ A compact rectangular laboratory with a cyan dome and a broad equipment window s
 | --- | --- | ---: | --- |
 | `laboratory-hull` | Laboratory body with viewport recess, dome footing and right-side crew-transfer elbow. Keep the cabin in x=968–1228, y=216–352. Publish glazing recess limits and radiator ports and mate the elbow from (968,286) to the command socket near (916,350). | 100 | `hub-connectors` |
 | `laboratory-glazing` | Segmented observatory dome above the cabin and its large blue viewing aperture. Seat the dome within x=1074–1194, y=175–218 and fit the completed rectangular window inset. Publish the clear interior shape for equipment placement. | 240 | `laboratory-hull` |
-| `laboratory-instruments` | Instrument silhouette and small apparatus visible inside the laboratory viewing aperture. Use the completed clear glazing field. Keep instruments in x=1086–1180, y=259–316 and preserve window tint, outer frame and separation between objects. | 250 | `laboratory-glazing` |
+| `laboratory-instruments` | Instrument silhouette and small apparatus visible inside the laboratory viewing aperture. Seat the instruments on the hull’s interior window-bay sill near y=316. Use the completed clear glazing field. Keep instruments in x=1086–1180, y=259–316 and preserve window tint, outer frame and separation between objects. | 250 | `laboratory-glazing`, `laboratory-hull` |
 | `laboratory-radiator` | A finned thermal radiator and local exchange loops at the right side. Keep fins within x=1238–1334, y=207–356 and mate loops at (1228,230) and (1228,340). Retain visible gaps between fin banks and clearance from the outer solar panels. | 260 | Published geometry |
 
 ### Communication system
@@ -132,8 +132,8 @@ The centered dock traverses y=560–706 with intentional cuff overlaps, a visibl
 
 | Task / output ID | Responsibility and fit check | Layer | Needs actual output from |
 | --- | --- | ---: | --- |
-| `docking-tunnel` | Narrow vertical transfer chamber with a transparent-looking cyan body and distinct inner field. Keep the tunnel in x=776–824, y=581–684 on the x=800 axis. Publish the cap profiles and internal mechanism bay limits, with open seam overlap for both collars. | 130 | Published geometry |
-| `docking-collars` | Upper and lower collars and mechanical transition rings that cap the chamber. Match the actual command socket and tunnel cap geometry at the published x=800 seam. Meet the standardized shuttle-nose seat at (800,704) without a gap. | 300 | `hub-connectors`, `docking-tunnel` |
+| `docking-tunnel` | Narrow vertical transfer chamber with a transparent-looking cyan body and distinct inner field. Keep the tunnel in x=776–824, y=581–684 on the x=800 axis. Fit the two completed collar seats and publish the internal mechanism bay limits. | 130 | `docking-collars` |
+| `docking-collars` | Upper and lower collars and mechanical transition rings that cap the chamber. Match the actual command socket and publish both tunnel seats at the x=800 seam. Meet the standardized shuttle-nose seat at (800,704). | 300 | `hub-connectors` |
 | `docking-mechanism` | Front-facing latch, alignment arms and structural locks on the transfer chamber. Keep fitting points within the completed tunnel mechanism bays and the latch legible near (800,635). Preserve at least one clear vertical glazing strip on either side. | 290 | `docking-tunnel` |
 
 ### Space shuttle
