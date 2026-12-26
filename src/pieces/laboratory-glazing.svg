@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="laboratory-glazing-tint" x1="0" x2=".82" y1="0" y2="1">
+      <stop offset="0" stop-color="#90E9FC"/>
+      <stop offset=".43" stop-color="#2AB9DF"/>
+      <stop offset="1" stop-color="#096384"/>
+    </linearGradient>
+  </defs>
+  <path d="M1076 222L1085 196L1106 175H1162L1183 196L1192 222Z" fill="#17263A"/>
+  <g stroke="#E5EAF0" stroke-width="2" stroke-linejoin="round" fill="url(#laboratory-glazing-tint)">
+    <path d="M1080 219L1088 198L1107 178H1121L1107 219Z"/>
+    <path d="M1107 219L1121 178H1148L1161 219Z"/>
+    <path d="M1161 219L1148 178H1161L1180 198L1188 219Z"/>
+  </g>
+  <path d="M1078 217H1190V222H1078Z" fill="#ADB9C6" stroke="#17263A" stroke-width="1.25"/>
+  <path d="M1090 257H1176L1185 266V309L1180 315H1086L1081 309V266Z" fill="url(#laboratory-glazing-tint)" fill-opacity=".92" stroke="#E5EAF0" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M1088 268L1093 263H1116L1087 287ZM1087 294L1124 263H1131L1087 304ZM1160 181L1174 197L1177 203L1173 207Z" fill="#F9FCFF" opacity=".25"/>
+  <path d="M1094 261H1173M1089 313H1177" fill="none" stroke="#F9FCFF" stroke-opacity=".68" stroke-width="1.25" stroke-linecap="round"/>
+</svg>
