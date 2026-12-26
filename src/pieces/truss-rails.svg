@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="truss-rails-web" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#E5EAF0"/>
+      <stop offset=".5" stop-color="#ADB9C6"/>
+      <stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M171 402H637V414H171ZM171 450H637V462H171Z" fill="url(#truss-rails-web)" stroke="#17263A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M177 405H631M177 453H631" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M177 411H631M177 459H631" fill="none" stroke="#69778B" stroke-width="1.25"/>
+    <path d="M211 406V410M321 406V410M429 406V410M514 406V410M603 406V410M211 454V458M321 454V458M429 454V458M514 454V458M603 454V458" fill="none" stroke="#69778B" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(1600 0) scale(-1 1)">
+    <path d="M171 402H637V414H171ZM171 450H637V462H171Z" fill="url(#truss-rails-web)" stroke="#17263A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M177 405H631M177 453H631" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M177 411H631M177 459H631" fill="none" stroke="#69778B" stroke-width="1.25"/>
+    <path d="M211 406V410M321 406V410M429 406V410M514 406V410M603 406V410M211 454V458M321 454V458M429 454V458M514 454V458M603 454V458" fill="none" stroke="#69778B" stroke-width="1.25"/>
+  </g>
+</svg>
