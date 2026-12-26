@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+    <g transform="translate(358 0)">
+      <path d="M-9 354H9V390L13 398H-13L-9 390Z" fill="#ADB9C6"/>
+      <path d="M3 358H8V390L11 397H3Z" fill="#69778B" stroke="none"/>
+      <path d="M-6 359V388" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M-14 346H14V356H-14Z" fill="#E5EAF0"/>
+      <path d="M-11 354H11" fill="none" stroke="#69778B" stroke-width="1.25"/>
+      <path d="M-14 398H14V408H-14Z" fill="#69778B"/>
+      <path d="M-12 399H12V402H-12Z" fill="#FFC84A" stroke="none"/>
+      <circle cx="-10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+      <circle cx="10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+    </g>
+    <g transform="translate(533 0)">
+      <path d="M-9 354H9V390L13 398H-13L-9 390Z" fill="#ADB9C6"/>
+      <path d="M3 358H8V390L11 397H3Z" fill="#69778B" stroke="none"/>
+      <path d="M-6 359V388" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M-14 346H14V356H-14Z" fill="#E5EAF0"/>
+      <path d="M-11 354H11" fill="none" stroke="#69778B" stroke-width="1.25"/>
+      <path d="M-14 398H14V408H-14Z" fill="#69778B"/>
+      <path d="M-12 399H12V402H-12Z" fill="#FFC84A" stroke="none"/>
+      <circle cx="-10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+      <circle cx="10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+    </g>
+    <g transform="translate(1038 0)">
+      <path d="M-9 356H9V390L13 398H-13L-9 390Z" fill="#ADB9C6"/>
+      <path d="M3 360H8V390L11 397H3Z" fill="#69778B" stroke="none"/>
+      <path d="M-6 361V388" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M-14 348H14V358H-14Z" fill="#E5EAF0"/>
+      <path d="M-11 356H11" fill="none" stroke="#69778B" stroke-width="1.25"/>
+      <path d="M-14 398H14V408H-14Z" fill="#69778B"/>
+      <path d="M-12 399H12V402H-12Z" fill="#FFC84A" stroke="none"/>
+      <circle cx="-10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+      <circle cx="10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+    </g>
+    <g transform="translate(1184 0)">
+      <path d="M-9 356H9V390L13 398H-13L-9 390Z" fill="#ADB9C6"/>
+      <path d="M3 360H8V390L11 397H3Z" fill="#69778B" stroke="none"/>
+      <path d="M-6 361V388" fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M-14 348H14V358H-14Z" fill="#E5EAF0"/>
+      <path d="M-11 356H11" fill="none" stroke="#69778B" stroke-width="1.25"/>
+      <path d="M-14 398H14V408H-14Z" fill="#69778B"/>
+      <path d="M-12 399H12V402H-12Z" fill="#FFC84A" stroke="none"/>
+      <circle cx="-10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+      <circle cx="10" cy="405" r="1.4" fill="#E5EAF0" stroke-width="1.25"/>
+    </g>
+  </g>
+</svg>
