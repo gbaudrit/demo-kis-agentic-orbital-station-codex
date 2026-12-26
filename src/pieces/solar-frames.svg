@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <!-- Clear apertures, left side: x=22..104 and 151..230. Mirror about x=800. -->
+  <!-- Each opening has clipped corners of 2 units, y=86..358 or 502..774. -->
+  <!-- Hinge pin centers x=116 and 139, mirrored around x=800. -->
+  <g transform="translate(0 0)">
+    <g fill="#FFC84A" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M21 81H105L109 85V359L105 363H21L17 359V85Z M24 86H102L104 88V356L102 358H24L22 356V88Z"/>
+      <path fill-rule="evenodd" d="M150 81H231L235 85V359L231 363H150L146 359V85Z M153 86H228L230 88V356L228 358H153L151 356V88Z"/>
+    </g>
+    <path d="M22 83H102M151 83H229M19 90V354M148 90V354" fill="none" stroke="#F9FCFF" stroke-width="1.25" opacity=".8"/>
+    <path d="M24 361H103M153 361H230" fill="none" stroke="#FF8D32" stroke-width="1.25"/>
+    <g transform="translate(0 112)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 243)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 338)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+  </g>
+  <g transform="translate(0 416)">
+    <g fill="#FFC84A" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M21 81H105L109 85V359L105 363H21L17 359V85Z M24 86H102L104 88V356L102 358H24L22 356V88Z"/>
+      <path fill-rule="evenodd" d="M150 81H231L235 85V359L231 363H150L146 359V85Z M153 86H228L230 88V356L228 358H153L151 356V88Z"/>
+    </g>
+    <path d="M22 83H102M151 83H229M19 90V354M148 90V354" fill="none" stroke="#F9FCFF" stroke-width="1.25" opacity=".8"/>
+    <path d="M24 361H103M153 361H230" fill="none" stroke="#FF8D32" stroke-width="1.25"/>
+    <g transform="translate(0 104)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 226)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 340)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+  </g>
+  <g transform="translate(1600 0) scale(-1 1) translate(0 0)">
+    <g fill="#FFC84A" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M21 81H105L109 85V359L105 363H21L17 359V85Z M24 86H102L104 88V356L102 358H24L22 356V88Z"/>
+      <path fill-rule="evenodd" d="M150 81H231L235 85V359L231 363H150L146 359V85Z M153 86H228L230 88V356L228 358H153L151 356V88Z"/>
+    </g>
+    <path d="M22 83H102M151 83H229M19 90V354M148 90V354" fill="none" stroke="#F9FCFF" stroke-width="1.25" opacity=".8"/>
+    <path d="M24 361H103M153 361H230" fill="none" stroke="#FF8D32" stroke-width="1.25"/>
+    <g transform="translate(0 112)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 243)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 338)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+  </g>
+  <g transform="translate(1600 0) scale(-1 1) translate(0 416)">
+    <g fill="#FFC84A" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M21 81H105L109 85V359L105 363H21L17 359V85Z M24 86H102L104 88V356L102 358H24L22 356V88Z"/>
+      <path fill-rule="evenodd" d="M150 81H231L235 85V359L231 363H150L146 359V85Z M153 86H228L230 88V356L228 358H153L151 356V88Z"/>
+    </g>
+    <path d="M22 83H102M151 83H229M19 90V354M148 90V354" fill="none" stroke="#F9FCFF" stroke-width="1.25" opacity=".8"/>
+    <path d="M24 361H103M153 361H230" fill="none" stroke="#FF8D32" stroke-width="1.25"/>
+    <g transform="translate(0 104)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 226)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+    <g transform="translate(0 340)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+      <path fill="#FFC84A" d="M105-8H116L121-4V4L116 8H105Z M150-8H139L134-4V4L139 8H150Z"/>
+      <circle cx="116" cy="0" r="2" fill="#F9FCFF"/>
+      <circle cx="139" cy="0" r="2" fill="#F9FCFF"/>
+    </g>
+  </g>
+</svg>
