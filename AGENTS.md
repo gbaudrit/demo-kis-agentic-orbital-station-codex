@@ -14,3 +14,4 @@ Read and follow the project's own technical instructions, architecture and valid
 - Use the [experiment prompts](prompts/README.md) with the Epic Delivery instructions above.
 - See [the experiment record](experiment.md) for the pinned inputs and environment.
 - Before taking a Task, read the [architecture and delivery plan](docs/architecture.md), the [geometry and piece contract](docs/geometry.md) and its [native issue hierarchy](docs/issues.md).
+- The [assembly sequence gate](docs/assembly-sequence.md) governs the reset. Obtain acceptance of the revised assembly order before starting implementation again.

@@ -7,5 +7,6 @@ This repository hosts the Codex experiment for the KIS Agentic Epic Delivery cha
 - [Reusable experiment prompts](prompts/README.md) and [experiment record](experiment.md)
 - [Architecture and delivery plan](docs/architecture.md), [geometry contract](docs/geometry.md) and [Live Viewer manifest](orbital-station-puzzle.json)
 - [GitHub issue hierarchy and direct dependencies](docs/issues.md)
+- [Assembly sequence and restart gate](docs/assembly-sequence.md)
 
 The project is published under the [MIT license](LICENSE).

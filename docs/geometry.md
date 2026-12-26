@@ -41,7 +41,7 @@ Bounds are composition allocations in SVG units. Keep painted strokes within the
 
 ## Interfaces
 
-A datum is a shared drawing coordinate in the main view. The piece at the front of a join owns visible trim. Published interfaces let independent pieces start immediately. A producing Task's final outline is required where the downstream component fits bespoke shoulders, recesses, or bends.
+A datum is a shared drawing coordinate in the main view. The piece at the front of a join owns visible trim. A producing Task's final outline is required where the downstream component fits bespoke shoulders, recesses, or bends. The [assembly sequence gate](assembly-sequence.md) controls production readiness.
 
 | Interface | Datum and allowed overlap | Geometry handoff and trim owner |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ A datum is a shared drawing coordinate in the main view. The piece at the front 
 
 ## Visual Tasks
 
-All Tasks in this inventory belong directly to their Feature’s implementation Stage. Each outcome is independently addressable and delegable. Native blocking dependencies are reserved for the explicit producer outputs below. An agent starting from published geometry uses it for layout even if the corresponding neighboring asset is absent.
+All Tasks in this inventory belong directly to their Feature’s implementation Stage. Each outcome is independently addressable and delegable. This inventory records existing technical prerequisites. The accepted [assembly sequence](assembly-sequence.md) will specify the additional native order blockers.
 
 ### Command hub
 
@@ -169,13 +169,8 @@ Warm power and cyan data remain distinct below the rails, converge at purposeful
 | `utility-connectors` | Mechanical boots and junction plates at visible power and data conduit ends. Fit the measured terminal widths and tangents from both saved conduit SVGs. Match the declared module ports, preserving the visual distinction between power and data. | 380 | `utility-power`, `utility-data` |
 | `utility-mounts` | Saddles, floating clips and short bridges that retain both visible networks at the structure. Center clips on actual straight portions of both conduits, show intentional overpasses only at crossing points and keep neighboring rail openings and the docking axis clear. | 370 | `utility-power`, `utility-data` |
 
-## Parallel handoffs
+## Geometric handoffs
 
-- Start from the approved drawing contract. `hub-hull`, `hub-connectors`, `truss-rails`, `truss-mounts`, `solar-masts`, `solar-frames`, `habitat-hull`, `habitat-portholes`, `laboratory-radiator`, `communication-mast`, `communication-dish`, `docking-tunnel`, `shuttle-fuselage`, `shuttle-wings`, `shuttle-engines`, `propulsion-nozzles`, `propulsion-thrusters`, `utility-power`, `utility-data`.
-- First downstream Tasks. `hub-glazing`, `hub-details`, `truss-braces`, `truss-joints`, `solar-cells`, `habitat-hatch`, `habitat-equipment`, `laboratory-hull`, `communication-antennas`, `docking-collars`, `docking-mechanism`, `shuttle-cockpit`, `propulsion-chassis`, `utility-connectors`, `utility-mounts`.
-- Dependency depth 2. `solar-joints`, `laboratory-glazing`, `propulsion-tanks`.
-- Dependency depth 3. `laboratory-instruments`.
-
-Use dependency depth to identify delegation opportunities. Release each Task as soon as its own prerequisites have reached their candidates and the local handoffs are available. Review each Feature on its candidate using the published interface registry, then validate both sides of each connection in the assembled Epic candidate.
+Review each Feature on its candidate using the published interface registry, then validate both sides of each connection in the assembled Epic candidate.
 
 For a geometric handoff, record the producer commit and exact outline, tangent or fitting dimensions in the corresponding issues. The consumer may inspect that SVG even across Feature branches without copying it into its own deliverables. Give each Task a single visual write path, and keep producing worktrees registered until the assembled asset is visible on the integration ref where practicable.
