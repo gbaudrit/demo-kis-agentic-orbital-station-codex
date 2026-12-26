@@ -2,7 +2,7 @@
 
 The [Orbital Research Station Epic](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/2) delivers one static, front-facing station. The [architecture and planning Stage](https://github.com/gbaudrit/demo-kis-agentic-orbital-station-codex/issues/3) owns this plan, the [geometry contract](geometry.md), the [qualification plan](qualification.md) and the [Live Viewer manifest](../orbital-station-puzzle.json).
 
-Implementation is paused under the [assembly sequence gate](assembly-sequence.md). The geometry and native issue inventory are the baseline for the revised order.
+The [assembly sequence gate](assembly-sequence.md) controls visual dispatch and allows parallel work on independent branches with a delivered attachment.
 
 ## Application
 
@@ -29,7 +29,7 @@ The candidate preparation waits for qualified Features and the integration check
 
 The Epic owner coordinates the integration branch, contracts and handoff. Assign a responsible Feature owner before its execution, and one responsible owner for each implementation, security or UX Stage before that Stage begins. An implementation Stage owner delegates ready, disjoint Task scopes and verifies geometry, source files and handoff before closing work. Review Stage owners and direct delivery validators are chosen independently of the relevant authors whenever capacity permits. Record the identity, Task, actual branch, checkout path, revisions and validation at handoff.
 
-During framing, Codex ran three independent sub-agents on geometry and manifest, qualification, and the temporary GitHub publication helper. Launch agents with a verified checkout and exclusive scope. Release visual production one Task at a time according to the accepted [assembly sequence](assembly-sequence.md). Roles can be held by the same responsible agent across Stages or Features where accountability and review independence allow.
+During framing, Codex ran three independent sub-agents on geometry and manifest, qualification, and the temporary GitHub publication helper. Launch agents with a verified checkout and exclusive scope. Parallel production follows the accepted [assembly sequence](assembly-sequence.md), with an actual delivered attachment for each new piece and a single writer to each Feature candidate. Roles can be held by the same responsible agent across Stages or Features where accountability and review independence allow.
 
 Use one registered worktree for each active Task, with the exact branch name in the manifest. Choose an accessible path per worktree and record it on handoff. Verify it from the execution repository with `git worktree list --porcelain`; do not derive it from a fixed directory convention. Save each finished visual contribution immediately in its assigned file. Keep its worktree accessible until the piece is observable on the local `integration/orbital-station` ref. Verify the integrated commit and coordinate a manifest update if a producing branch changes. Closing a slot or issue does not justify removing the only observed source.
 
