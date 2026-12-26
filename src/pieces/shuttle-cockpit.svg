@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Shuttle cockpit glazing</title>
+  <defs>
+    <linearGradient id="shuttle-cockpit-glass" x2="0.75" y2="1">
+      <stop stop-color="#85E5FF"/><stop offset=".37" stop-color="#2AB9DF"/>
+      <stop offset="1" stop-color="#096384"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M785.8 719.5H814.2L827.5 737.5V745.4L821.5 751.5H778.5L772.5 745.4V737.5Z" fill="#ADB9C6" stroke-width="1.5"/>
+    <path d="M787 722H813L824 737V745L820 749H780L776 745V737Z" fill="#17263A" stroke-width="1.35"/>
+    <path d="M786 725H791L788 746H781L778.5 744V738Z" fill="url(#shuttle-cockpit-glass)" stroke-width="1"/>
+    <path d="M794 724H806L810 746H790Z" fill="url(#shuttle-cockpit-glass)" stroke-width="1"/>
+    <path d="M809 725H814L821.5 738V744L819 746H812Z" fill="url(#shuttle-cockpit-glass)" stroke-width="1"/>
+    <path d="M782 737L788 729M795 728L801 728L793 739M812 728L817 734" fill="none" stroke="#F9FCFF" stroke-width="1.2" stroke-linecap="round" opacity=".8"/>
+    <path d="M785 747H815" fill="none" stroke="#69778B" stroke-width="1.05" stroke-linecap="round"/>
+  </g>
+</svg>
