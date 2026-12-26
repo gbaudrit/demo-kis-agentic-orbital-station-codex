@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Propulsion service chassis and open tank rack</title>
+  <defs>
+    <linearGradient id="propulsion-chassis-metal" x2="0" y2="1">
+      <stop stop-color="#F9FCFF"/><stop offset=".25" stop-color="#E5EAF0"/>
+      <stop offset=".68" stop-color="#ADB9C6"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+    <linearGradient id="propulsion-chassis-side" x2="1" y2="0">
+      <stop stop-color="#69778B"/><stop offset="1" stop-color="#ADB9C6"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M904.83 514.83L927 537Q937 547 937 562V603Q937 622 956 622H966" fill="none" stroke-width="16"/>
+    <path d="M904.83 514.83L927 537Q937 547 937 562V603Q937 622 956 622H966" fill="none" stroke="#ADB9C6" stroke-width="12"/>
+    <path d="M912 518l18 18q10 10 10 24v42q0 17 17 17" fill="none" stroke="#F9FCFF" stroke-width="1.25"/>
+    <path d="M929 573h16v6h-16zM930 601h14v5h-14z" fill="#69778B" stroke-width="1.5"/>
+    <path d="M948 613h13v18h-13z" fill="#FFC84A" stroke-width="1.6"/>
+    <path d="M970 551H1204L1221 562L1232 584V681L1219 702L1203 713H970L950 690V573ZM1062 580V688H1197V580Z" fill="url(#propulsion-chassis-metal)" fill-rule="evenodd" stroke-width="3"/>
+    <path d="M952 576L967 560V705L952 687ZM1204 555L1220 565L1232 586V679L1217 700L1204 708Z" fill="url(#propulsion-chassis-side)" stroke-width="1.75"/>
+    <path d="M971 565H1198M971 699H1199M970 575V689" fill="none" stroke="#F9FCFF" stroke-width="1.3"/>
+    <path d="M979 578H1040L1047 585V675L1040 682H979L974 677V584Z" fill="#69778B" stroke-width="1.7"/>
+    <path d="M984 585H1037V672H984Z" fill="#ADB9C6" stroke-width="1.4"/>
+    <path d="M993 602h35v16h-35z" fill="#17263A" stroke-width="1.6"/>
+    <path d="M997 609h10m3 0h6m3 0h5" fill="none" stroke="#2AB9DF" stroke-width="1.6"/>
+    <path d="M992 634H1028M992 640H1028M992 646H1028M992 652H1028" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M1056 575H1201V692H1056ZM1062 580V688H1197V580Z" fill="#3C4B5D" fill-rule="evenodd" stroke-width="1.6"/>
+    <path d="M1059 626H1199V638H1059Z" fill="#69778B" stroke-width="1.6"/>
+    <path d="M1058 590H1069V616H1058ZM1191 590H1202V616H1191ZM1058 644H1069V670H1058ZM1191 644H1202V670H1191Z" fill="#69778B" stroke-width="1.45"/>
+    <path d="M1090 581H1104V590H1090ZM1154 581H1168V590H1154ZM1090 621H1104V642H1090ZM1154 621H1168V642H1154ZM1090 675H1104V687H1090ZM1154 675H1168V687H1154Z" fill="#FFC84A" stroke-width="1.35"/>
+    <path d="M1089 573H1166M1089 696H1166" fill="none" stroke="#17263A" stroke-width="1.3"/>
+    <rect x="1065" y="564" width="10" height="8" rx="1.5" fill="#FFC84A" stroke-width="1.4"/>
+    <rect x="1077" y="564" width="10" height="8" rx="1.5" fill="#2AB9DF" stroke-width="1.4"/>
+    <path d="M1224 596H1233V616H1224ZM1224 651H1233V671H1224Z" fill="#FFC84A" stroke-width="1.5"/>
+    <path d="M1202 554H1214V565H1202ZM1202 702H1214V712H1202Z" fill="#ADB9C6" stroke-width="1.5"/>
+    <path d="M1208 555v9m0 140v7" fill="none" stroke="#F9FCFF" stroke-width="1.2"/>
+  </g>
+</svg>

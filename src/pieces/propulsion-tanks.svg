@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Pair of propulsion pressure vessels</title>
+  <defs>
+    <linearGradient id="propulsion-tanks-shell" x2="0" y2="1">
+      <stop stop-color="#F9FCFF"/><stop offset=".22" stop-color="#E5EAF0"/>
+      <stop offset=".67" stop-color="#ADB9C6"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+    <linearGradient id="propulsion-tanks-ring" x2="0" y2="1">
+      <stop stop-color="#FFD867"/><stop offset=".52" stop-color="#FFC84A"/><stop offset="1" stop-color="#BA6E31"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M1085 586H1174C1186 586 1192 594 1192 606C1192 618 1186 626 1174 626H1085C1074 626 1067 618 1067 606C1067 594 1074 586 1085 586Z" fill="url(#propulsion-tanks-shell)" stroke-width="2.3"/>
+    <path d="M1083 588Q1077 595 1077 606Q1077 617 1083 624M1175 588Q1181 595 1181 606Q1181 617 1175 624" fill="none" stroke="#69778B" stroke-width="1.45"/>
+    <path d="M1090 587H1104V625H1090ZM1154 587H1168V625H1154Z" fill="url(#propulsion-tanks-ring)" stroke-width="1.4"/>
+    <path d="M1094 591V620M1158 591V620" fill="none" stroke="#F9FCFF" stroke-width="1.2" opacity=".8"/>
+    <path d="M1108 594H1149" fill="none" stroke="#F9FCFF" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="1117" y="602" width="23" height="9" rx="1.5" fill="#69778B" stroke-width="1.2"/>
+    <path d="M1120 606h8m3 0h6" fill="none" stroke="#F9FCFF" stroke-width="1.1"/>
+    <path d="M1085 640H1174C1186 640 1192 648 1192 660C1192 672 1186 680 1174 680H1085C1074 680 1067 672 1067 660C1067 648 1074 640 1085 640Z" fill="url(#propulsion-tanks-shell)" stroke-width="2.3"/>
+    <path d="M1083 642Q1077 649 1077 660Q1077 671 1083 678M1175 642Q1181 649 1181 660Q1181 671 1175 678" fill="none" stroke="#69778B" stroke-width="1.45"/>
+    <path d="M1090 641H1104V679H1090ZM1154 641H1168V679H1154Z" fill="url(#propulsion-tanks-ring)" stroke-width="1.4"/>
+    <path d="M1094 645V674M1158 645V674" fill="none" stroke="#F9FCFF" stroke-width="1.2" opacity=".8"/>
+    <path d="M1108 648H1149" fill="none" stroke="#F9FCFF" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="1117" y="656" width="23" height="9" rx="1.5" fill="#69778B" stroke-width="1.2"/>
+    <path d="M1121 661h4m3 0h9" fill="none" stroke="#F9FCFF" stroke-width="1.1"/>
+  </g>
+</svg>
