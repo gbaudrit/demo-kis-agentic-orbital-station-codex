@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Shuttle swept wings</title>
+  <defs>
+    <linearGradient id="shuttle-wings-metal" x2="0" y2="1">
+      <stop stop-color="#F9FCFF"/><stop offset=".44" stop-color="#E5EAF0"/>
+      <stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+    <linearGradient id="shuttle-wings-edge" x2="0" y2="1">
+      <stop stop-color="#FFC84A"/><stop offset="1" stop-color="#E86C32"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M764 759L778 777V827L766 844H744L728 836L686 834L670 829V812L684 805L732 789L749 773Z" fill="url(#shuttle-wings-metal)" stroke-width="2.8"/>
+    <path d="M672 814L687 807L737 790L754 775L763 767L758 779L739 798L691 815L681 820V831L672 828Z" fill="url(#shuttle-wings-edge)" stroke-width="1.5"/>
+    <path d="M685 826L727 828L745 837H767M690 819L733 804L751 800L759 805V826" fill="none" stroke="#69778B" stroke-width="1.5"/>
+    <path d="M699 819L720 812M728 817L739 812M732 832L748 839" fill="none" stroke="#F9FCFF" stroke-width="1.45" stroke-linecap="round"/>
+    <path d="M741 814h9v10h-9z" fill="#ADB9C6" stroke-width="1.2"/>
+    <path d="M669.5 818h5v5h-5z" fill="#2AB9DF" stroke-width="1.2"/>
+    <g transform="translate(1600 0) scale(-1 1)">
+      <path d="M764 759L778 777V827L766 844H744L728 836L686 834L670 829V812L684 805L732 789L749 773Z" fill="url(#shuttle-wings-metal)" stroke-width="2.8"/>
+      <path d="M672 814L687 807L737 790L754 775L763 767L758 779L739 798L691 815L681 820V831L672 828Z" fill="url(#shuttle-wings-edge)" stroke-width="1.5"/>
+      <path d="M685 826L727 828L745 837H767M690 819L733 804L751 800L759 805V826" fill="none" stroke="#69778B" stroke-width="1.5"/>
+      <path d="M699 819L720 812M728 817L739 812M732 832L748 839" fill="none" stroke="#F9FCFF" stroke-width="1.45" stroke-linecap="round"/>
+      <path d="M741 814h9v10h-9z" fill="#ADB9C6" stroke-width="1.2"/>
+      <path d="M669.5 818h5v5h-5z" fill="#FFC84A" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>
