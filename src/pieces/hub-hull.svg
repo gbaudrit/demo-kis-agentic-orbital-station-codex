@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="hub-hull-face" x1="0" x2="0.76" y1="0" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="0.56" stop-color="#E5EAF0"/>
+      <stop offset="1" stop-color="#ADB9C6"/>
+    </linearGradient>
+    <linearGradient id="hub-hull-seat" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#37475D"/>
+      <stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+  </defs>
+  <path d="M748 288H852L940 374V474L852 560H748L660 474V374Z" fill="#17263A"/>
+  <g stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+    <path d="M749 290H851L845 309H755Z" fill="#E5EAF0"/>
+    <path d="M851 290L938 375L919 383L845 309Z" fill="#ADB9C6"/>
+    <path d="M938 375V473L919 465V383Z" fill="#69778B"/>
+    <path d="M938 473L851 558L845 539L919 465Z" fill="#69778B"/>
+    <path d="M851 558H749L755 539H845Z" fill="#ADB9C6"/>
+    <path d="M749 558L662 473L681 465L755 539Z" fill="#ADB9C6"/>
+    <path d="M662 473V375L681 383V465Z" fill="#E5EAF0"/>
+    <path d="M662 375L749 290L755 309L681 383Z" fill="#F9FCFF"/>
+    <path d="M755 309H845L919 383V465L845 539H755L681 465V383Z" fill="url(#hub-hull-face)"/>
+  </g>
+  <g fill="none" stroke="#69778B" stroke-width="1.25">
+    <path d="M755 309L761 322M845 309L839 322M919 383L894 389M919 465L894 459M845 539L839 526M755 539L761 526M681 465L706 459M681 383L706 389"/>
+    <path d="M681 418H738M862 418H919M681 430H737M863 430H919"/>
+  </g>
+  <g fill="url(#hub-hull-seat)" stroke="#17263A" stroke-width="2" stroke-linejoin="round">
+    <path d="M761 322H839L820 363H780Z"/>
+    <path d="M706 389L750 345L763 376L740 410Z"/>
+    <path d="M894 389L850 345L837 376L860 410Z"/>
+    <path d="M706 459L750 503L763 472L740 438Z"/>
+    <path d="M894 459L850 503L837 472L860 438Z"/>
+    <path d="M761 526H839L820 485H780Z"/>
+    <circle cx="800" cy="424" r="54"/>
+  </g>
+  <g fill="none" stroke="#F9FCFF" stroke-width="1.25" stroke-linecap="round">
+    <path d="M762 311H838M684 389V411M684 437V459"/>
+    <path d="M765 324H835M710 388L749 349M890 388L851 349"/>
+  </g>
+</svg>
