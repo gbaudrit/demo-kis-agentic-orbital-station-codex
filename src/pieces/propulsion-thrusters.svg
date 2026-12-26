@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Upper and lower propulsion maneuvering pods</title>
+  <defs>
+    <linearGradient id="propulsion-thrusters-body" x2="0" y2="1">
+      <stop stop-color="#E5EAF0"/><stop offset=".45" stop-color="#ADB9C6"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M1202 557L1223 531L1238 531L1229 541L1212 563Z" fill="#69778B" stroke-width="2.2"/>
+    <path d="M1206 554L1224 534H1232" fill="none" stroke="#E5EAF0" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M1202 710L1222 737L1238 737V730H1227L1212 703Z" fill="#69778B" stroke-width="2.2"/>
+    <path d="M1207 706L1224 733H1232" fill="none" stroke="#E5EAF0" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M1227 514H1258L1269 520V532L1258 538H1227L1221 532V520Z" fill="url(#propulsion-thrusters-body)" stroke-width="2"/>
+    <path d="M1262 518H1273L1286 513V539L1273 534H1262Z" fill="#69778B" stroke-width="1.6"/>
+    <path d="M1265 519H1270V533H1265Z" fill="#FFC84A" stroke-width="1.2"/>
+    <ellipse cx="1285" cy="526" rx="3" ry="12.2" fill="#17263A" stroke-width="1.3"/>
+    <path d="M1228 518H1256M1227 534H1257" fill="none" stroke="#F9FCFF" stroke-width="1.25"/>
+    <path d="M1230 523H1245M1230 529H1245" fill="none" stroke="#69778B" stroke-width="1.3" stroke-linecap="round"/>
+    <circle cx="1252" cy="526" r="2" fill="#2AB9DF" stroke-width="1"/>
+    <path d="M1227 724H1258L1269 730V742L1258 748H1227L1221 742V730Z" fill="url(#propulsion-thrusters-body)" stroke-width="2"/>
+    <path d="M1262 728H1273L1286 723V749L1273 744H1262Z" fill="#69778B" stroke-width="1.6"/>
+    <path d="M1265 729H1270V743H1265Z" fill="#FFC84A" stroke-width="1.2"/>
+    <ellipse cx="1285" cy="736" rx="3" ry="12.2" fill="#17263A" stroke-width="1.3"/>
+    <path d="M1228 728H1256M1227 744H1257" fill="none" stroke="#F9FCFF" stroke-width="1.25"/>
+    <path d="M1230 733H1245M1230 739H1245" fill="none" stroke="#69778B" stroke-width="1.3" stroke-linecap="round"/>
+    <circle cx="1252" cy="736" r="2" fill="#2AB9DF" stroke-width="1"/>
+  </g>
+</svg>
