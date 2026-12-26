@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Glazed transfer tunnel</title>
+  <desc>A narrow cyan pressure chamber with clear side windows and a centered mounting rail for the docking latch.</desc>
+  <defs>
+    <linearGradient id="docking-tunnel-tint" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#096384"/>
+      <stop offset=".31" stop-color="#2AB9DF"/>
+      <stop offset=".54" stop-color="#176E98"/>
+      <stop offset=".79" stop-color="#45CBE8"/>
+      <stop offset="1" stop-color="#096384"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M776 581H824V684H776Z" fill="#ADB9C6" stroke-width="2.5"/>
+    <path d="M781 585H819V680H781Z" fill="url(#docking-tunnel-tint)" fill-opacity=".92" stroke-width="2"/>
+    <path d="M784 589H790V676H784Z M810 589H815V676H810Z" fill="#56D5E8" fill-opacity=".53" stroke="none"/>
+    <path d="M785 592V614 M785 648V674 M814 591V615 M814 651V675" fill="none" stroke="#E3FBFF" stroke-opacity=".8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M793 589H807V677H793Z" fill="#096384" fill-opacity=".45" stroke="none"/>
+    <path d="M794 591L806 613 M806 591L794 613 M794 654L806 674 M806 654L794 674" stroke="#E5EAF0" stroke-opacity=".55" stroke-width="1.35"/>
+    <path d="M798 619H802V651H798Z" fill="#ADB9C6" stroke-width="1.25"/>
+    <g fill="#69778B" stroke-width="1">
+      <circle cx="800" cy="621" r="1.4"/>
+      <circle cx="800" cy="649" r="1.4"/>
+    </g>
+    <path d="M777 599V667 M823 599V667" fill="none" stroke="#F9FCFF" stroke-width="1.3"/>
+  </g>
+</svg>
