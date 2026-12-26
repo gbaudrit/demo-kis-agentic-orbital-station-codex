@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Habitat personnel hatch</title>
+  <defs>
+    <linearGradient id="habitat-hatch-metal" x2="0" y2="1">
+      <stop stop-color="#E5EAF0"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <rect x="506.5" y="257.5" width="54" height="76" rx="8" fill="#FFC84A" stroke-width="2"/>
+    <rect x="511" y="263" width="45" height="65" rx="6" fill="#17263A" stroke-width="1.5"/>
+    <rect x="514" y="266" width="39" height="59" rx="5" fill="url(#habitat-hatch-metal)" stroke-width="1.3"/>
+    <path d="M518 276v-4h30v4M518 319h31" fill="none" stroke="#F9FCFF" stroke-width="1.3"/>
+    <rect x="507" y="274" width="7" height="9" rx="2" fill="#ADB9C6" stroke-width="1.4"/>
+    <rect x="507" y="309" width="7" height="9" rx="2" fill="#ADB9C6" stroke-width="1.4"/>
+    <circle cx="534" cy="296" r="11" fill="#283A4D" stroke-width="1.75"/>
+    <circle cx="534" cy="296" r="8" fill="#69778B" stroke="#FFC84A" stroke-width="2"/>
+    <path d="M534 287v18M525 296h18M528 290l12 12M540 290l-12 12" fill="none" stroke="#ADB9C6" stroke-width="1.25"/>
+    <circle cx="534" cy="296" r="2.6" fill="#FFC84A" stroke-width="1.25"/>
+    <rect x="544" y="310" width="6" height="7" rx="2" fill="#17263A" stroke-width="1.3"/>
+    <circle cx="547" cy="313" r="1.1" fill="#2AB9DF" stroke="none"/>
+  </g>
+</svg>
