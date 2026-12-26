@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  background: #050c1d;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(0.5rem, 2vmin, 1.5rem);
+}
+
+#station {
+  display: block;
+  width: min(100%, calc((100svh - 3rem) * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background:
+    radial-gradient(circle at 22% 12%, #a1b6d2 0 1px, transparent 1.5px),
+    radial-gradient(circle at 77% 21%, #627d9f 0 1px, transparent 1.5px),
+    radial-gradient(circle at 11% 72%, #7a94b7 0 1px, transparent 1.5px),
+    radial-gradient(circle at 84% 83%, #a1b6d2 0 1px, transparent 1.5px),
+    radial-gradient(ellipse at 50% 45%, #101f3c, #050c1d 74%);
+}
