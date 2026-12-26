@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Secondary communications antennas</title>
+  <desc>A twin whip array and a compact directional transceiver carried by asymmetric folding booms.</desc>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M782 188H751L737 199H725V181 M767 188L752 203H738 M818 174H848L859 160H877V150 M835 174L850 184H865" fill="none" stroke-width="8"/>
+    <path d="M782 188H751L737 199H725V181 M767 188L752 203H738 M818 174H848L859 160H877V150 M835 174L850 184H865" fill="none" stroke="#ADB9C6" stroke-width="4"/>
+    <path d="M730 194L739 201L752 193 M849 179L861 168L873 166" fill="none" stroke="#69778B" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M720 182V139 M731 182V134" fill="none" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M720 182V139 M731 182V134" fill="none" stroke="#E5EAF0" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M716 179H735V186H716Z M746 184H756V193H746Z M846 168H853V177H846Z" fill="#FFC84A" stroke-width="1.7"/>
+    <path d="M738 199H747V207H738Z M859 180H873V188H859Z" fill="#E5EAF0" stroke-width="1.75"/>
+    <path d="M870 151Q864 145 868 139Q872 135 877 135Q884 135 886 141Q888 146 882 151Z" fill="#E5EAF0" stroke-width="2"/>
+    <path d="M872 149H883V154H872Z" fill="#FFC84A" stroke-width="1.75"/>
+    <path d="M873 141Q877 137 882 141" fill="none" stroke="#F9FCFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M863 183H869" fill="none" stroke="#096384" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+</svg>

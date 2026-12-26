@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Communications lattice mast</title>
+  <desc>A braced steel mounting tower with two outboard antenna sockets and a gold handrail.</desc>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M792 268H808V284H792Z" fill="#ADB9C6" stroke-width="2.5"/>
+    <path d="M804 269H808V283H804Z" fill="#69778B" stroke="none"/>
+    <path d="M783 251H817V270L812 274H788L783 270Z" fill="#ADB9C6" stroke-width="3"/>
+    <path d="M789 256V269 M798 256V269 M808 256V269" stroke="#69778B" stroke-width="1.25"/>
+    <path d="M776 240H824L829 245V252L823 257H777L771 252V245Z" fill="#E5EAF0" stroke-width="2.5"/>
+    <path d="M775 252H825L822 255H778Z" fill="#69778B" stroke="none"/>
+    <path d="M777 246H823" fill="none" stroke="#F9FCFF" stroke-width="1.5"/>
+    <path d="M788 234H812V241H788Z" fill="#69778B" stroke-width="2"/>
+    <path d="M788 233L811 212L789 191L811 169L789 148L811 126" fill="none" stroke-width="7" stroke-linecap="round"/>
+    <path d="M788 233L811 212L789 191L811 169L789 148L811 126" fill="none" stroke="#ADB9C6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M785 116H791V239H785Z M809 116H815V239H809Z" fill="#E5EAF0" stroke-width="2.5"/>
+    <path d="M789 147H811 M789 191H811 M789 233H811" fill="none" stroke="#69778B" stroke-width="1.5"/>
+    <path d="M783 182H789V194H783L776 191V185Z M811 168H817L824 171V177L817 180H811Z" fill="#ADB9C6" stroke-width="2"/>
+    <path d="M778 187H784 M816 173H822" fill="none" stroke="#F9FCFF" stroke-width="1.25"/>
+    <path d="M781 241V229L784 226H816L819 229V241 M790 227V241 M810 227V241" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M781 241V229L784 226H816L819 229V241 M790 227V241 M810 227V241" fill="none" stroke="#FFC84A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M795 108H805V115H795Z" fill="#69778B" stroke-width="2"/>
+    <path d="M782 112H818V121L815 124H785L782 121Z" fill="#E5EAF0" stroke-width="2.5"/>
+    <path d="M787 116H813" fill="none" stroke="#F9FCFF" stroke-width="1.5"/>
+    <g fill="#69778B" stroke-width="1">
+      <circle cx="787" cy="120" r="1.25"/>
+      <circle cx="813" cy="120" r="1.25"/>
+      <circle cx="778" cy="249" r="1.25"/>
+      <circle cx="822" cy="249" r="1.25"/>
+    </g>
+  </g>
+</svg>
