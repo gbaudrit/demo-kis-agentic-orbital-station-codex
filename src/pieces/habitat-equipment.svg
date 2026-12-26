@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Habitat fittings and transfer elbow</title>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M619 286H642Q657 286 657 302V312Q657 323 664 330L681.17 347.17" fill="none" stroke-width="20"/>
+    <path d="M619 286H642Q657 286 657 302V312Q657 323 664 330L681.17 347.17" fill="none" stroke="#ADB9C6" stroke-width="16"/>
+    <path d="M622 282H642Q661 282 661 302V312Q661 321 667 327L680 340" fill="none" stroke="#F9FCFF" stroke-width="1.5"/>
+    <path d="M645 295L653 287M649 311H665M660 334L672 322" fill="none" stroke="#69778B" stroke-width="2"/>
+    <path d="M619 276h7v20h-7z" fill="#FFC84A" stroke-width="1.6"/>
+    <path d="M317 221h53v11h-53zM531 221h49v11h-49z" fill="#69778B" stroke-width="1.7"/>
+    <path d="M329 221v-20h17v20zM548 221v-17h19v17z" fill="#ADB9C6" stroke-width="1.7"/>
+    <path d="M326 201l4-7h15l4 7zM542 204v-7l5-3h21l5 3v7z" fill="#E5EAF0" stroke-width="1.7"/>
+    <path d="M336 193v-10M558 194v-13" fill="none" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="336" cy="183" r="2" fill="#FFC84A" stroke-width="1"/>
+    <circle cx="558" cy="181" r="2" fill="#FFC84A" stroke-width="1"/>
+    <rect x="372" y="221" width="38" height="13" rx="3" fill="#ADB9C6" stroke-width="1.65"/>
+    <path d="M378 226h26M378 230h20" fill="none" stroke="#69778B" stroke-width="1.2"/>
+    <path d="M377 309h30l4 4v7h-38v-7z" fill="#69778B" stroke-width="1.3"/>
+    <path d="M379 314h4m4 0h4m4 0h4m4 0h4" fill="none" stroke="#E5EAF0" stroke-width="1.45" stroke-linecap="round"/>
+    <path d="M468 303h13v13h-13z" fill="#69778B" stroke-width="1.3"/>
+    <path d="M472 307h5v5h-5z" fill="#2AB9DF" stroke-width="1"/>
+  </g>
+</svg>

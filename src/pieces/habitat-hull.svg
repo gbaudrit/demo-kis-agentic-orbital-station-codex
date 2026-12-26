@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Habitat pressure hull</title>
+  <defs>
+    <linearGradient id="habitat-hull-metal" x2="0" y2="1">
+      <stop stop-color="#F9FCFF"/><stop offset=".29" stop-color="#E5EAF0"/>
+      <stop offset=".7" stop-color="#ADB9C6"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+    <linearGradient id="habitat-hull-cap" x2="0" y2="1">
+      <stop stop-color="#E5EAF0"/><stop offset="1" stop-color="#69778B"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#17263A" stroke-linejoin="round">
+    <path d="M344 337h28v12h-28zM519 337h28v12h-28z" fill="#69778B" stroke-width="2"/>
+    <path d="M318 224H574C604 224 622 244 622 266V305C622 331 602 348 575 348H318C290 348 270 331 270 305V266C270 243 289 224 318 224Z" fill="url(#habitat-hull-metal)" stroke-width="3"/>
+    <path d="M319 226C293 226 271 243 271 266V305C271 329 290 347 319 347Q306 326 306 303V269Q306 246 319 226ZM573 226C601 226 621 244 621 266V305C621 328 601 347 573 347Q586 325 586 303V269Q586 246 573 226Z" fill="url(#habitat-hull-cap)" stroke-width="1.75"/>
+    <path d="M323 236H570M323 321H495M566 321H573M324 333H570" fill="none" stroke="#69778B" stroke-width="1.3"/>
+    <path d="M322 238H568M325 323H494M329 336H566" fill="none" stroke="#F9FCFF" stroke-width="1.25" opacity=".8"/>
+    <path d="M319 229V343M574 229V343M486 242V328" fill="none" stroke="#69778B" stroke-width="1.5"/>
+    <path d="M275 267L300 255M275 305L300 317M617 265L592 254M617 305L592 317" fill="none" stroke="#F9FCFF" stroke-width="1.4"/>
+    <path d="M343 242H455L461 248V257H337V248Z" fill="#ADB9C6" stroke-width="1.4"/>
+    <path d="M349 248H378M388 248H448" fill="none" stroke="#F9FCFF" stroke-width="1.3"/>
+    <path d="M505 265q0-9 10-9h37q10 0 10 9v61q0 9-10 9h-37q-10 0-10-9z" fill="#69778B" stroke-width="2"/>
+    <g fill="#69778B" stroke-width="1.25">
+      <circle cx="354" cy="285" r="13"/><circle cx="390" cy="285" r="13"/>
+      <circle cx="426" cy="285" r="13"/><circle cx="462" cy="285" r="13"/>
+    </g>
+    <path d="M610 275H622V297H610L605 291V281Z" fill="#ADB9C6" stroke-width="2"/>
+    <path d="M445 342h8v7h-8zM461 342h8v7h-8z" fill="#FFC84A" stroke-width="1.5"/>
+  </g>
+</svg>

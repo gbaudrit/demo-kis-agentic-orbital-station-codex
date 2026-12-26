@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <title>Four habitat portholes</title>
+  <defs>
+    <linearGradient id="habitat-portholes-glass" x2="0.8" y2="1">
+      <stop stop-color="#2AB9DF"/><stop offset="1" stop-color="#096384"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(354 285)">
+      <circle r="13" fill="#FFC84A" stroke="#17263A" stroke-width="1.7"/>
+      <circle r="9.3" fill="url(#habitat-portholes-glass)" stroke="#17263A" stroke-width="1.2"/>
+      <path d="M-6 2Q-8-4-2-7L4-7Q-2-5-6 2Z" fill="#F9FCFF" opacity=".8"/>
+      <path d="M-5 7Q0 9 5 6" fill="none" stroke="#62DDF5" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0-12v1.2M12 0h-1.2M0 12v-1.2M-12 0h1.2" fill="none" stroke="#17263A" stroke-width="1"/>
+  </g>
+  <g transform="translate(390 285)">
+      <circle r="13" fill="#FFC84A" stroke="#17263A" stroke-width="1.7"/>
+      <circle r="9.3" fill="url(#habitat-portholes-glass)" stroke="#17263A" stroke-width="1.2"/>
+      <path d="M-6 2Q-8-4-2-7L4-7Q-2-5-6 2Z" fill="#F9FCFF" opacity=".8"/>
+      <path d="M-5 7Q0 9 5 6" fill="none" stroke="#62DDF5" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0-12v1.2M12 0h-1.2M0 12v-1.2M-12 0h1.2" fill="none" stroke="#17263A" stroke-width="1"/>
+  </g>
+  <g transform="translate(426 285)">
+      <circle r="13" fill="#FFC84A" stroke="#17263A" stroke-width="1.7"/>
+      <circle r="9.3" fill="url(#habitat-portholes-glass)" stroke="#17263A" stroke-width="1.2"/>
+      <path d="M-6 2Q-8-4-2-7L4-7Q-2-5-6 2Z" fill="#F9FCFF" opacity=".8"/>
+      <path d="M-5 7Q0 9 5 6" fill="none" stroke="#62DDF5" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0-12v1.2M12 0h-1.2M0 12v-1.2M-12 0h1.2" fill="none" stroke="#17263A" stroke-width="1"/>
+  </g>
+  <g transform="translate(462 285)">
+      <circle r="13" fill="#FFC84A" stroke="#17263A" stroke-width="1.7"/>
+      <circle r="9.3" fill="url(#habitat-portholes-glass)" stroke="#17263A" stroke-width="1.2"/>
+      <path d="M-6 2Q-8-4-2-7L4-7Q-2-5-6 2Z" fill="#F9FCFF" opacity=".8"/>
+      <path d="M-5 7Q0 9 5 6" fill="none" stroke="#62DDF5" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M0-12v1.2M12 0h-1.2M0 12v-1.2M-12 0h1.2" fill="none" stroke="#17263A" stroke-width="1"/>
+  </g>
+</svg>
